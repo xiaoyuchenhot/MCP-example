@@ -2,6 +2,10 @@
 
 A comprehensive Model Context Protocol (MCP) server that provides calculator tools, documentation resources, and prompt templates. This server supports both stdio and SSE (Server-Sent Events) transports, making it compatible with various MCP clients including Claude Desktop.
 
+<a href="https://glama.ai/mcp/servers/@xiaoyuchenhot/MCP-example">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@xiaoyuchenhot/MCP-example/badge" alt="Multi-Tool Server MCP server" />
+</a>
+
 ## Features
 
 ### 🧮 Calculator Tools (8 Tools)
